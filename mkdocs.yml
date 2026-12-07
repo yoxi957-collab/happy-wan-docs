@@ -1,0 +1,6 @@
+site_name: Happy Wan 4.0 Documentation
+site_description: 45-Second 1080p Continuous Multi-Shot Video With Native Dialogue and Foley
+theme:
+  name: readthedocs
+nav:
+  - Happy Wan Launch Overview: index.md
